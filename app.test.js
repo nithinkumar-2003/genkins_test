@@ -9,3 +9,7 @@ test('should add two numbers correctly', () => {
 test('should handle negative numbers', () => {
     assert.strictEqual(add(-5, 10), 5);
 });
+
+test('should add zero correctly', () => {
+    assert.strictEqual(add(0, 0), 0);
+});
